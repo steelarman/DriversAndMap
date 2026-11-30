@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="DriversAndMap.Tests/DriversAndMap.Tests.csproj" Id="51bd9f8c-f2b1-4330-a0f9-20592a96beec">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="DriversAndMap/DriversAndMap.csproj" Id="7a37e54d-f4ac-405f-80c2-4bcd3d16ef8e">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
